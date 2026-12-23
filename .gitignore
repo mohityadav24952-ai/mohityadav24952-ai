@@ -1,0 +1,9 @@
+# These change every day: the workflow publishes them on the output branch
+assets/hero*.svg
+assets/highlights*.svg
+assets/ratings-*.svg
+assets/activity*.svg
+assets/snake.svg
+snake.src.svg
+dist/
+out/

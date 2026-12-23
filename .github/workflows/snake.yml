@@ -1,18 +1,25 @@
-name: Generate Snake
+name: Update profile cards
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
   schedule:
     - cron: "0 0 * * *"
 
 permissions:
   contents: write
 
+concurrency: profile-cards
+
 jobs:
-  generate:
+  update:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
+      - uses: actions/checkout@v4
+
       - uses: Platane/snk@v3
         with:
           github_user_name: mohityadav24952-ai
@@ -20,9 +27,18 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
+      - name: Refresh the numbers and draw the cards
+        run: |
+          git fetch -q --depth=1 origin output && git show FETCH_HEAD:data.json > saved.json && mv saved.json data.json || echo "using data.json from main"
+          cp dist/github-contribution-grid-snake-dark.svg snake.src.svg
+          node update.mjs
+          node build.mjs
+          mkdir -p out
+          cp dist/*.svg assets/*.svg data.json out/
+
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: out
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
