@@ -16,16 +16,34 @@
 <h3 align="center"><picture><source media="(max-width: 600px)" srcset="assets/h-projects-m.svg"><img src="assets/h-projects.svg" width="840" alt="Projects"></picture></h3>
 
 <p align="center">
-<a href="https://github.com/mohityadav24952-ai/MargDarshak"><picture><source media="(max-width: 600px)" srcset="assets/margdarshak-m.svg"><img src="assets/margdarshak.svg" width="840" alt="MargDarshak: agentic travel planner for India. FastAPI, LangGraph, MCP, pgvector, Next.js. 551 automated tests."></picture></a><br>
-<b>MargDarshak</b>: <a href="https://marg-darshak-gamma.vercel.app">Live</a> · <a href="https://www.youtube.com/watch?v=n-sHK6XcQqE">Demo</a> · <a href="https://github.com/mohityadav24952-ai/MargDarshak">Code</a>
+<a href="https://marg-darshak-gamma.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/margdarshak-m.svg"><img src="assets/margdarshak.svg" width="840" alt="MargDarshak: agentic travel planner for India. FastAPI, LangGraph, MCP, pgvector, Next.js. 551 automated tests."></picture></a><br>
+<a href="https://marg-darshak-gamma.vercel.app"><img src="assets/go-margdarshak-live.svg" width="104" alt="MargDarshak: live app"></a>
+<a href="https://www.youtube.com/watch?v=n-sHK6XcQqE"><img src="assets/go-margdarshak-demo.svg" width="104" alt="MargDarshak: demo video"></a>
+<a href="https://github.com/mohityadav24952-ai/MargDarshak"><img src="assets/go-margdarshak-code.svg" width="104" alt="MargDarshak: code"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/mohityadav24952-ai/ONEstopPlacement"><img src="assets/onestop.svg" width="412" alt="ONEstopPlacement: AI placement preparation. FastAPI, Next.js, Supabase, Gemini."></a>
-<a href="https://github.com/mohityadav24952-ai/VeloxRide"><img src="assets/veloxride.svg" width="412" alt="VeloxRide: real-time ride hailing. React, Node.js, MongoDB, Socket.io."></a><br>
-<b>ONEstopPlacement</b>: <a href="https://on-estop-placement.vercel.app">Live</a> · <a href="https://www.youtube.com/watch?v=R2dpkvRwat8">Demo</a> · <a href="https://github.com/mohityadav24952-ai/ONEstopPlacement">Code</a>
-&nbsp;&nbsp;&nbsp; <b>VeloxRide</b>: <a href="https://github.com/mohityadav24952-ai/VeloxRide">Code</a>
+<a href="https://anvik-ruby.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/anvik-m.svg"><img src="assets/anvik.svg" width="840" alt="ANVIK: an AI agent that finds out why software broke and asks before it repairs anything. LangGraph, MCP, FastAPI, RAG, Next.js. Right in 18 of 19 unseen cases (final test of version 1)."></picture></a><br>
+<a href="https://anvik-ruby.vercel.app"><img src="assets/go-anvik-live.svg" width="104" alt="ANVIK: live app"></a>
+<a href="https://www.youtube.com/watch?v=4nhUBhJnfgU"><img src="assets/go-anvik-demo.svg" width="104" alt="ANVIK: demo video"></a>
+<a href="https://github.com/mohityadav24952-ai/Anvik"><img src="assets/go-anvik-code.svg" width="104" alt="ANVIK: code"></a>
 </p>
+
+<p align="center">
+<a href="https://on-estop-placement.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/onestop-m.svg"><img src="assets/onestop.svg" width="840" alt="ONEstopPlacement: AI placement preparation. FastAPI, Next.js, Supabase, Gemini. 387 automated tests."></picture></a><br>
+<a href="https://on-estop-placement.vercel.app"><img src="assets/go-onestop-live.svg" width="104" alt="ONEstopPlacement: live app"></a>
+<a href="https://www.youtube.com/watch?v=R2dpkvRwat8"><img src="assets/go-onestop-demo.svg" width="104" alt="ONEstopPlacement: demo video"></a>
+<a href="https://github.com/mohityadav24952-ai/ONEstopPlacement"><img src="assets/go-onestop-code.svg" width="104" alt="ONEstopPlacement: code"></a>
+</p>
+
+<p align="center">
+<a href="https://velox-ride.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/veloxride-m.svg"><img src="assets/veloxride.svg" width="840" alt="VeloxRide: real-time ride hailing. React, Node.js, PostgreSQL, Socket.IO. 57 API endpoints, 14 live events."></picture></a><br>
+<a href="https://velox-ride.vercel.app"><img src="assets/go-veloxride-live.svg" width="104" alt="VeloxRide: live app"></a>
+<a href="https://www.youtube.com/watch?v=8nTEXLcMKvE"><img src="assets/go-veloxride-demo.svg" width="104" alt="VeloxRide: demo video"></a>
+<a href="https://github.com/mohityadav24952-ai/VeloxRide"><img src="assets/go-veloxride-code.svg" width="104" alt="VeloxRide: code"></a>
+</p>
+
+<p align="center"><sub>* Final test of ANVIK version 1, December 2026, one run per case. Road map in the VeloxRide card: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</sub></p>
 
 <h3 align="center"><picture><source media="(max-width: 600px)" srcset="assets/h-cp-m.svg"><img src="assets/h-cp.svg" width="840" alt="Competitive programming"></picture></h3>
 
@@ -38,7 +56,7 @@
 <h3 align="center"><picture><source media="(max-width: 600px)" srcset="assets/h-skills-m.svg"><img src="assets/h-skills.svg" width="840" alt="Skills"></picture></h3>
 
 <p align="center">
-<picture><source media="(max-width: 600px)" srcset="assets/skills-m.svg"><img src="assets/skills.svg" width="840" alt="C++, Python, Java, JavaScript, TypeScript, React, Next.js, Tailwind, Node.js, Express, FastAPI, Socket.io, PostgreSQL, MongoDB, MySQL, Supabase, LangGraph, MCP, Gemini, Docker, Git, GitHub Actions, pytest, HTML."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/skills-m.svg"><img src="assets/skills.svg" width="840" alt="C++, Python, Java, JavaScript, TypeScript, React, Next.js, Tailwind, Leaflet, Node.js, Express, FastAPI, Socket.io, PostgreSQL, MongoDB, MySQL, Supabase, SQLAlchemy, LangGraph, MCP, Gemini, Docker, Git, GitHub Actions, pytest, HTML."></picture>
 </p>
 
 <h3 align="center"><picture><source media="(max-width: 600px)" srcset="assets/h-activity-m.svg"><img src="assets/h-activity.svg" width="840" alt="Activity"></picture></h3>
