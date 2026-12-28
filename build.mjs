@@ -132,8 +132,24 @@ function project(n, c, right, name, sub, long, short, nums, tools, label, scene,
     R.rides.map((d, i) => `<g class="mv" style="offset-path:path('${d}');animation-delay:-${i * 3.1}s"><circle r="10" fill="#fff" fill-opacity=".22"/><circle r="3.8" fill="#fff"/></g>`).join('') + pin(at(R.rides[0]), 'Clock Tower') + pin(to(R.rides[0]), 'ISBT', 18),
     `.mv{animation:mv 9s ease-in-out infinite}@keyframes mv{0%{offset-distance:0%;opacity:0}8%{opacity:1}82%{offset-distance:100%;opacity:1}92%,100%{offset-distance:100%;opacity:0}}.tw{animation:tw 4s ease-in-out infinite}@keyframes tw{50%{opacity:.2}}`);
 }
+// Pecunor: one real case from its data. Seven accounts pay one, which pays three, in the order it happened; the quiet dots are everyone else
+const FERN = '#a3cf95';
+{
+  const H = [196, 96], IN = i => [22, 9 + i * 29], OUT = i => [370, 38 + i * 58], BAD = '#e58a7c';
+  const line = ([x, y], [a, b]) => `M${x} ${y}C${(x + a) / 2} ${y} ${(x + a) / 2} ${b} ${a} ${b}`;
+  const paid = [[1, 4], [1, 3], [1, 0], [0, 1], [1, 5], [1, 6], [0, 0], [1, 2], [0, 2], [1, 1]].map(([into, i]) => into ? line(IN(i), H) : line(H, OUT(i)));
+  const crowd = Array.from({ length: 34 }, (_, i) => [8 + (i * 83.7) % 376, 4 + (i * 137.3) % 214]);
+  project('pecunor', FERN, true, 'Pecunor', 'Money laundering investigator', ['Scores synthetic bank payments, joins the', 'risky ones into cases and shows where the', 'money went. Built with Suraj Barthwal.'], ['Finds risky payments and shows where the', 'money went. Built with Suraj Barthwal.'],
+    [['5M', 'payments'], ['44%', 'alerts correct**'], ['283', 'automated tests']], ['LightGBM', 'PyTorch', 'FastAPI', 'LangGraph', 'Next.js'], 'Pecunor: a money laundering investigator, built with Suraj Barthwal. 5 million synthetic payments studied, 44% of alerts correct at 500 alerts a day, 283 automated tests.',
+    () => `<defs><radialGradient id="pg">${stops([[0, FERN, .3], [1, FERN, 0]])}</radialGradient></defs><ellipse cx="196" cy="96" rx="190" ry="120" fill="url(#pg)" opacity=".55"/>` +
+      crowd.map(([x, y], i) => { const [a, b] = crowd[(i + 5) % 34]; return `<path d="M${x.toFixed(0)} ${y.toFixed(0)}L${a.toFixed(0)} ${b.toFixed(0)}" stroke="${FERN}" stroke-opacity=".08"/><circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${1.4 + i % 3 * .5}" fill="${FERN}" fill-opacity=".28"/>`; }).join('') +
+      paid.map((d, i) => `<path d="${d}" fill="none" stroke="${BAD}" stroke-opacity=".16" stroke-width="1.6"/><path class="p${i}" d="${d}" fill="none" stroke="${BAD}" stroke-width="2.4" stroke-linecap="round" pathLength="100"/>`).join('') +
+      Array.from({ length: 7 }, (_, i) => `<circle cx="${IN(i)[0]}" cy="${IN(i)[1]}" r="5.5" fill="${BG}" stroke="#e4eedd" stroke-width="1.8"/>`).join('') + [0, 1, 2].map(i => `<rect x="${OUT(i)[0] - 5.5}" y="${OUT(i)[1] - 5.5}" width="11" height="11" rx="1.5" fill="${BG}" stroke="#e4eedd" stroke-width="1.8"/>`).join('') +
+      `<circle class="hr" cx="${H[0]}" cy="${H[1]}" r="19" fill="${FERN}" fill-opacity=".22"/><circle cx="${H[0]}" cy="${H[1]}" r="9.5" fill="#f3f8ee" stroke="${FERN}" stroke-width="3"/>`,
+    paid.map((_, i) => `.p${i}{stroke-dasharray:100;animation:p${i} 12s ease-in-out infinite}@keyframes p${i}{0%,${3 + i * 6}%{stroke-dashoffset:100;opacity:0}${4 + i * 6}%{opacity:1}${11 + i * 6}%,94%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}`).join('') + `.hr{transform-box:fill-box;transform-origin:center;animation:hr 2.4s ease-in-out infinite}@keyframes hr{50%{transform:scale(1.35);opacity:.5}}`);
+}
 // the buttons under each card
-for (const [n, c] of [['margdarshak', GOLD], ['anvik', EMB], ['onestop', SAGE], ['veloxride', DUSK]]) for (const [k, t, d] of [['live', 'Live app', 'M9 5h10v10M19 5L6 18'], ['demo', 'Demo', 'M8 5l11 7-11 7z'], ['code', 'Code', 'M9 6l-6 6 6 6M15 6l6 6-6 6']])
+for (const [n, c] of [['margdarshak', GOLD], ['anvik', EMB], ['onestop', SAGE], ['veloxride', DUSK], ['pecunor', FERN]]) for (const [k, t, d] of [['live', 'Live app', 'M9 5h10v10M19 5L6 18'], ['demo', 'Demo', 'M8 5l11 7-11 7z'], ['code', 'Code', 'M9 6l-6 6 6 6M15 6l6 6-6 6']])
   svg(`go-${n}-${k}`, 128, 44, t, `<rect x="4" y="3" width="120" height="36" rx="18" fill="${c}" fill-opacity="${k === 'live' ? 1 : .08}" stroke="${c}" stroke-opacity=".5" stroke-width="1.2"/><g transform="translate(${k === 'live' ? 20 : 30} 12.5) scale(.72)"><path d="${d}" fill="none" stroke="${k === 'live' ? '#1a120c' : c}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>` + T(k === 'live' ? 44 : 55, 26.5, 15.5, t, k === 'live' ? '#1a120c' : INK, 600));
 
 /* ── competitive programming ──────────────────────────── */

@@ -43,7 +43,14 @@
 <a href="https://github.com/mohityadav24952-ai/VeloxRide"><img src="assets/go-veloxride-code.svg" width="104" alt="VeloxRide: code"></a>
 </p>
 
-<p align="center"><sub>* Final test of ANVIK version 1, December 2026, one run per case. Road map in the VeloxRide card: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</sub></p>
+<p align="center">
+<a href="https://pecunor.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/pecunor-m.svg"><img src="assets/pecunor.svg" width="840" alt="Pecunor: a money laundering investigator, built with Suraj Barthwal. LightGBM, PyTorch, FastAPI, LangGraph, Next.js. 5 million synthetic payments studied, 283 automated tests."></picture></a><br>
+<a href="https://pecunor.vercel.app"><img src="assets/go-pecunor-live.svg" width="104" alt="Pecunor: live app"></a>
+<a href="https://www.youtube.com/watch?v=-DEbvg9nOx4"><img src="assets/go-pecunor-demo.svg" width="104" alt="Pecunor: demo video"></a>
+<a href="https://github.com/mohityadav24952-ai/Pecunor"><img src="assets/go-pecunor-code.svg" width="104" alt="Pecunor: code"></a>
+</p>
+
+<p align="center"><sub>* Final test of ANVIK version 1, December 2026, one run per case. ** On synthetic test data, at 500 alerts a day. Road map in the VeloxRide card: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</sub></p>
 
 <h3 align="center"><picture><source media="(max-width: 600px)" srcset="assets/h-cp-m.svg"><img src="assets/h-cp.svg" width="840" alt="Competitive programming"></picture></h3>
 
